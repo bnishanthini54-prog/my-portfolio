@@ -1,0 +1,226 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Header Section */
+header {
+    background-color: #14213d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h2 {
+    color: #fca311;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #fca311;
+}
+
+/* Home Section */
+#home {
+    background: linear-gradient(135deg, #14213d, #243b64);
+    color: white;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 70px 10%;
+    gap: 20px;
+}
+
+#home h1 {
+    font-size: 42px;
+}
+
+#home h2 {
+    color: #fca311;
+    font-size: 25px;
+}
+
+#home p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+#home a {
+    background-color: #fca311;
+    color: #14213d;
+    padding: 12px 28px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#home a:hover {
+    background-color: white;
+}
+
+/* Common Section Styling */
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #14213d;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+section p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* About Section */
+#about {
+    background-color: white;
+}
+
+/* Education Section */
+#education {
+    background-color: #e8eef7;
+}
+
+/* Skills Section */
+#skills {
+    background-color: white;
+}
+
+#skills p {
+    display: inline-block;
+    background-color: #14213d;
+    color: white;
+    padding: 12px 25px;
+    margin: 8px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+#skills p:hover {
+    background-color: #fca311;
+    color: #14213d;
+}
+
+/* Projects Section */
+#projects {
+    background-color: #e8eef7;
+}
+
+#projects p {
+    background-color: white;
+    padding: 18px;
+    margin: 12px auto;
+    max-width: 500px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+/* Contact Section */
+#contact {
+    background-color: white;
+}
+
+#contact a {
+    color: #14213d;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    color: #fca311;
+}
+
+/* Footer Section */
+footer {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+/* Mobile Responsive Design */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        margin: 7px;
+    }
+
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home h2 {
+        font-size: 20px;
+    }
+
+    section {
+        padding: 45px 6%;
+    }
+
+    section h2 {
+        font-size: 25px;
+    }
+}
+.profile-photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid orange;
+    margin-bottom: 20px;
+}
+.top-btn {
+    background-color: orange;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    display: block;
+    margin: 20px auto;
+    font-size: 16px;
+}
+
+.top-btn:hover {
+    background-color: darkorange;
+}
